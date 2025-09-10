@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    background-color: #faf4e8;
+}
+
+header img{
+    width: 100%;
+    height: auto;
+}
+
+.titulo{
+    text-align: center;
+    padding: 15px 0px;
+}
+
+.galeria{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0 auto ;
+}
+
+.galeria img{
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 9px 0px #585858;
+
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+.galeria a{
+    flex: 1 1 calc(25% - 10px);
+    margin: 5px;
+}
+
+.btn-voltar {
+    background-color: #7b68ff;
+    color: #e2efff;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    gap: 8px;
+    box-shadow: 0px 1px 10px #4634bb;
+    transition: background-color 0.3s ease; 
+    text-decoration: none; 
+    outline: none;
+    width: 5rem;
+    height: 2rem;
+}
+
+.btn-voltar:hover {
+    background-color: #b181e8;
+}
+
+
+.video {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin: 20px auto;
+    width: 100%;
+    max-width: 800px;
+    
+}
+
+.video iframe {
+    width: 100%;         
+    border: none;
+    aspect-ratio: 16 / 9;
+}
+
+
+footer{
+    background-color: #7b68ff;
+    color: #faf4e8;
+    font-size: 1.2rem;
+    margin-bottom: 0px;
+    text-align: center;
+}
+
+@media(max-width: 1200px){
+    .galeria a{
+        flex: 1 1 calc(33.3% - 10px);
+        
+    }
+}
+
+@media(max-width: 800px){
+    .galeria a{
+        flex: 1 1 calc(50% - 10px);
+       
+    }
+}
+
+@media(max-width: 500px){
+    .galeria a{
+        flex: 1 1 100%;
+        
+    }
+}
+
